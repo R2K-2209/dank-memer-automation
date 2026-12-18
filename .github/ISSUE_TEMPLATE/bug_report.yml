@@ -1,0 +1,43 @@
+name: Bug Report
+description: Report a bug, DOM detection issue, or UI glitch on Windows or Android
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - Windows Extension (Chrome / Brave)
+        - Android App (.apk)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Release Version / Preset Used
+      placeholder: "e.g. v1.1.0 - Fishing ML: Catch & Bulk Sell (Tokens)"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (e.g. button missed, bucket reload stuck, status bar overlap).
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Logs (Dashboard -> Logs)
+      description: Copy/paste lines from the Logs tab (include the startup [Stealth] line if on Android).
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Pre-flight Checks
+      options:
+        - label: I tested the latest release from this repository
+          required: true
+        - label: On Android, Desktop View is OFF unless needed and Test Beep works
+          required: false
