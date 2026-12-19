@@ -1,12 +1,15 @@
 # Dank Assistant — Dank Memer Automation (Windows Extension & Android APK)
 
-> **Official Site & Setup Guides:** [**dankassistant.tech**](https://dankassistant.tech) · [**Windows Extension Download**](https://dankassistant.tech/download/windows) · [**Android APK Download**](https://dankassistant.tech/download/android) · [**3×3 Fishing ML Guide**](https://dankassistant.tech/guides/fishing-ml-3x3) · [**Safety & SHA-256 Verification**](https://dankassistant.tech/guides/is-dank-assistant-safe)
+> **Official Site, Video & Setup Guides:** [**dankassistant.tech**](https://dankassistant.tech) · [**YouTube Walkthrough (7m)**](https://youtu.be/FnTHrYmAGgY) · [**Windows Extension Download**](https://dankassistant.tech/download/windows) · [**Android APK Download**](https://dankassistant.tech/download/android) · [**Safety & FAQ**](https://dankassistant.tech/#reference)
 
 On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (Chrome & Brave MV3)** and **Android 8.0+ (Standalone APK)**. Runs in the background or minimized on Windows with your mouse free, and runs in Split-Screen or Minimized Pop-up Window mode on Android.
 
 <p align="center">
   <a href="https://dankassistant.tech/download/windows">
     <img src="https://img.shields.io/badge/Website-dankassistant.tech-ff444f?style=for-the-badge" alt="Official Dank Assistant Website" />
+  </a>
+  <a href="https://youtu.be/FnTHrYmAGgY">
+    <img src="https://img.shields.io/badge/YouTube-Full%20Walkthrough%20(7m26s)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Watch Dank Assistant Full Walkthrough on YouTube" />
   </a>
   <a href="https://github.com/R2K-2209/dank-memer-automation/raw/main/DankAssistant-Extension-Windows.zip">
     <img src="https://img.shields.io/badge/Download-Windows%20Extension%20(.zip)-2ee58a?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Download Dank Memer Automation Extension for Windows" />
@@ -24,6 +27,14 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
 </p>
 
 <p align="center">
+  <a href="https://youtu.be/FnTHrYmAGgY">
+    <img src="https://dankassistant.tech/assets/youtube-thumbnail.jpg" alt="Watch Dank Assistant Full Walkthrough, 3x3 ML Solver & Live Brave Install on YouTube" width="92%" />
+  </a>
+  <br />
+  <sub><b>▶ <a href="https://youtu.be/FnTHrYmAGgY">Watch Full 7-Minute Walkthrough on YouTube</a></b> — 3×3 /fish ML solver, /search &amp; /crime priorities, 0/47 VirusTotal check &amp; live Brave install.</sub>
+</p>
+
+<p align="center">
   <img src="assets/discord-live-dashboard.jpg" alt="Dank Assistant running beside Discord Web with privacy-masked captures showing 3x3 ML fishing tile detection" width="100%" />
 </p>
 
@@ -31,7 +42,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
 
 ## Core Features
 
-1. **On-Device 3×3 ML Fishing Solver ([Read the ML Guide](https://dankassistant.tech/guides/fishing-ml-3x3)):**
+1. **On-Device 3×3 ML Fishing Solver ([Explore Live Demo](https://dankassistant.tech/#features)):**
    * Evaluates every tile (`FISH`, `BOMB`, `EMPTY`) locally inside your browser or mobile app—even underneath Discord's `ALT` overlay badge—with zero external ML servers or API keys.
 2. **Full Auto-Farm Presets (`/fish`, `/flow`, `/search`, `/crime`, Vacuum & NPCs):**
    * Automates `/fish` catches and bucket **Sell All Fish → Sell for Tokens**, `/flow` loops, `/search`, `/crime`, `Vacuum`, smart NPC offers, and a **Combined** preset.
@@ -124,7 +135,7 @@ while (bot.running) {
 
 * **100% On-Device:** Runs strictly on your own PC or Android device with zero external telemetry servers or credential collection.
 * **Account Guidance:** Safe pacing for casual sessions on a main Discord ID, though using an **alt account** is always recommended for heavy or long runs.
-* **Verify Checksums & VirusTotal Reports ([Full Safety Guide](https://dankassistant.tech/guides/is-dank-assistant-safe)):**
+* **Verify Checksums & VirusTotal Reports ([Full Safety Checklist](https://dankassistant.tech/#reference)):**
   * `DankAssistant-Extension-Windows.zip` (`298,374 bytes`) — SHA-256: `e4ad44559921b6464e86417c7c9c40151440e088304b1773fc15c8a95a7c1fe5` ([VirusTotal Report](https://www.virustotal.com/gui/file/e4ad44559921b6464e86417c7c9c40151440e088304b1773fc15c8a95a7c1fe5))
   * `DankAssistant-Android.apk` (`312,688 bytes`) — SHA-256: `747d0b3f0d51e4f4ac87412cb8c616c511b8b4926d84be6227a817e6e33b2011` ([VirusTotal Report](https://www.virustotal.com/gui/file/747d0b3f0d51e4f4ac87412cb8c616c511b8b4926d84be6227a817e6e33b2011))
 
