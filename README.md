@@ -18,6 +18,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
     <img src="https://img.shields.io/badge/Download-Android%20App%20(.apk)-38bdf8?style=for-the-badge&logo=android&logoColor=black" alt="Download Dank Memer Automation Android APK" />
   </a>
   <br />
+  <img src="https://img.shields.io/badge/Release-v1.2.0-f59e0b?style=for-the-badge" alt="Latest Release v1.2.0" />
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(Chrome%20%26%20Brave)-0078D6?style=for-the-badge&logo=windows" alt="Windows Chrome and Brave Compatible" />
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(Standalone%20APK)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android 8.0 and above Compatible" />
 </p>
@@ -40,6 +41,16 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
 
 ---
 
+## What's New in v1.2.0
+
+* **Redesigned Left-Sidebar Layout (Windows & Android):** Replaced top header tabs with a dedicated left sidebar (`Dashboard` → `Fish` → `Logs` → `Scripts`) using the obsidian/amber UI theme and cleaner card spacing.
+* **This Run + Total Earnings Telemetry:** Dashboard tracks both **This Run** and **Total** Coins & Tokens separately, with quick **Run Reset** and **All** reset controls while preserving run progress across Pause/Resume.
+* **Coins vs. Tokens Exchange Toggle:** Switch live inside the **Fish** tab between **Tokens** and **Coins** for both bucket Bulk-Sell (`Open Buckets` → `Sell All Fish`) and single-catch confirmations.
+* **Live Miss Rate Slider (`0%–15%`):** Fine-tune natural adjacent-tile miss probability on the fly with a one-tap circular reset icon (`2.5%` default).
+* **Human `@Dank Memer fish catch` Auto-Cast:** Checks if an active board or cooldown exists on a fresh **Play** start (~1.5s, never on Resume) and opens a fresh `/fish` card via `@Dank Memer` mention typing — plus a `25s` automatic fallback if the board goes missing.
+
+---
+
 ## Core Features
 
 1. **On-Device 3×3 ML Fishing Solver ([Explore Live Demo](https://dankassistant.tech/#features)):**
@@ -49,7 +60,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
    * Locks cleanly onto your own card so fast public server chat never hijacks another player's buttons.
 3. **True Background on Windows · Split-Screen on Android:**
    * **Windows (`DankAssistant-Extension-Windows.zip`):** Keeps farming completely in the background or even when the Discord window is **minimized** (plus **Auto-Isolate Tab** window mode), leaving your physical mouse and screen free for other work or games.
-   * **Android (`DankAssistant-Android.apk`):** Standalone 305 KB native browser app requiring no root and no Accessibility permissions, with a draggable **`[Dank | Play | Panel]`** bar built for **Split-Screen** and **Minimized Pop-up Window** multitasking.
+   * **Android (`DankAssistant-Android.apk`):** Standalone 670 KB native browser app requiring no root and no Accessibility permissions, with a draggable **`[Dank | Play | Panel]`** pill built for **Split-Screen** and **Minimized Pop-up Window** multitasking, Dynamic Island break countdowns, and a floating menu sheet.
 4. **Verification Guard (Never Bypasses CAPTCHAs):**
    * Detects CAPTCHA / Verify prompts immediately, stops execution on the spot, and sounds a high-visibility alert chime so you solve verification yourself.
 
@@ -74,8 +85,8 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧪 ML Lab Inspector</h3>
-      <p>Run <strong>Detect Active Tab Board</strong> or test screenshots via <strong>Test Image</strong> to preview per-tile probabilities directly on-device.</p>
+      <h3>🧪 Fish Tab &amp; ML Inspector</h3>
+      <p>Switch Coins/Tokens payout mode, tune Miss Rate %, toggle <code>@Dank Memer fish catch</code> auto-cast, and test active boards or screenshots via <strong>Test Image</strong> on-device.</p>
       <img src="assets/ml-lab-inspector.jpg" alt="Dank Assistant ML Lab showing 9-tile water grid confidence classification" />
     </td>
     <td width="50%" valign="top">
@@ -104,7 +115,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
 
 ### Option B: Android APK (`DankAssistant-Android.apk`)
 
-> Requires **Android 8.0+ (API 26+)**. Standalone 305 KB APK — no root and no Accessibility permissions required.
+> Requires **Android 8.0+ (API 26+)**. Standalone 670 KB APK — no root and no Accessibility permissions required.
 
 1. Download [**`DankAssistant-Android.apk`**](https://dankassistant.tech/download/android) and enable **Install unknown apps** when prompted.
 2. Open **Dank Assistant**, sign in to Discord Web, leave **Desktop View OFF** in Options, and tap **Test Beep** to verify alarm volume.
@@ -135,9 +146,9 @@ while (bot.running) {
 
 * **100% On-Device:** Runs strictly on your own PC or Android device with zero external telemetry servers or credential collection.
 * **Account Guidance:** Safe pacing for casual sessions on a main Discord ID, though using an **alt account** is always recommended for heavy or long runs.
-* **Verify Checksums & VirusTotal Reports ([Full Safety Checklist](https://dankassistant.tech/#reference)):**
-  * `DankAssistant-Extension-Windows.zip` (`298,374 bytes`) — SHA-256: `e4ad44559921b6464e86417c7c9c40151440e088304b1773fc15c8a95a7c1fe5` ([VirusTotal Report](https://www.virustotal.com/gui/file/e4ad44559921b6464e86417c7c9c40151440e088304b1773fc15c8a95a7c1fe5))
-  * `DankAssistant-Android.apk` (`312,688 bytes`) — SHA-256: `747d0b3f0d51e4f4ac87412cb8c616c511b8b4926d84be6227a817e6e33b2011` ([VirusTotal Report](https://www.virustotal.com/gui/file/747d0b3f0d51e4f4ac87412cb8c616c511b8b4926d84be6227a817e6e33b2011))
+* **Verify v1.2.0 Checksums ([Full Safety Checklist](https://dankassistant.tech/#reference) · [GitHub Releases](https://github.com/R2K-2209/dank-memer-automation/releases)):**
+  * `DankAssistant-Extension-Windows.zip` (`783,997 bytes`) — SHA-256: `24c120309d8da2a54fe527142478f998c7692083ea05afc0d8f8491ec740c65b`
+  * `DankAssistant-Android.apk` (`686,094 bytes`) — SHA-256: `1ec3a5c1df5d6bce1dd603e4fc3e89fa03f414f887c4ee59c538c3eb2cfcd2ed`
 
 ---
 
