@@ -18,7 +18,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
     <img src="https://img.shields.io/badge/Download-Android%20App%20(.apk)-38bdf8?style=for-the-badge&logo=android&logoColor=black" alt="Download Dank Memer Automation Android APK" />
   </a>
   <br />
-  <img src="https://img.shields.io/badge/Release-v1.2.0-f59e0b?style=for-the-badge" alt="Latest Release v1.2.0" />
+  <img src="https://img.shields.io/badge/Release-v1.2.1-f59e0b?style=for-the-badge" alt="Latest Release v1.2.1" />
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(Chrome%20%26%20Brave)-0078D6?style=for-the-badge&logo=windows" alt="Windows Chrome and Brave Compatible" />
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(Standalone%20APK)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android 8.0 and above Compatible" />
 </p>
@@ -41,13 +41,13 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
 
 ---
 
-## What's New in v1.2.0
+## What's New in v1.2.1
 
-* **Redesigned Left-Sidebar Layout (Windows & Android):** Replaced top header tabs with a dedicated left sidebar (`Dashboard` → `Fish` → `Logs` → `Scripts`) using the obsidian/amber UI theme and cleaner card spacing.
+* **Fixed 25s Stuck Cooldown & Auto-Cast Focus Handoff:** Resolved an issue where 15s cooldown re-centering / 26s watchdog resets blocked the 25s `@Dank Memer fish catch` fallback, and added a `minMsgId` pending-cast barrier plus newest-card target switching so focus moves immediately onto the newly spawned `/fish` card in both DMs and busy servers.
+* **Redesigned Left-Sidebar Layout (Windows & Android):** Dedicated left sidebar (`Dashboard` → `Fish` → `Logs` → `Scripts`) using the obsidian/amber UI theme and cleaner card spacing.
 * **This Run + Total Earnings Telemetry:** Dashboard tracks both **This Run** and **Total** Coins & Tokens separately, with quick **Run Reset** and **All** reset controls while preserving run progress across Pause/Resume.
 * **Coins vs. Tokens Exchange Toggle:** Switch live inside the **Fish** tab between **Tokens** and **Coins** for both bucket Bulk-Sell (`Open Buckets` → `Sell All Fish`) and single-catch confirmations.
-* **Live Miss Rate Slider (`0%–15%`):** Fine-tune natural adjacent-tile miss probability on the fly with a one-tap circular reset icon (`2.5%` default).
-* **Human `@Dank Memer fish catch` Auto-Cast:** Checks if an active board or cooldown exists on a fresh **Play** start (~1.5s, never on Resume) and opens a fresh `/fish` card via `@Dank Memer` mention typing — plus a `25s` automatic fallback if the board goes missing.
+* **Live Miss Rate Slider (`0%–15%`) & Human Auto-Cast:** Fine-tune natural adjacent-tile miss probability live with circular icon reset (`2.5%` default) plus `@Dank Memer fish catch` auto-cast on fresh starts.
 
 ---
 
@@ -60,7 +60,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
    * Locks cleanly onto your own card so fast public server chat never hijacks another player's buttons.
 3. **True Background on Windows · Split-Screen on Android:**
    * **Windows (`DankAssistant-Extension-Windows.zip`):** Keeps farming completely in the background or even when the Discord window is **minimized** (plus **Auto-Isolate Tab** window mode), leaving your physical mouse and screen free for other work or games.
-   * **Android (`DankAssistant-Android.apk`):** Standalone 670 KB native browser app requiring no root and no Accessibility permissions, with a draggable **`[Dank | Play | Panel]`** pill built for **Split-Screen** and **Minimized Pop-up Window** multitasking, Dynamic Island break countdowns, and a floating menu sheet.
+   * **Android (`DankAssistant-Android.apk`):** Standalone 674 KB native browser app requiring no root and no Accessibility permissions, with a draggable **`[Dank | Play | Panel]`** pill built for **Split-Screen** and **Minimized Pop-up Window** multitasking, Dynamic Island break countdowns, and a floating menu sheet.
 4. **Verification Guard (Never Bypasses CAPTCHAs):**
    * Detects CAPTCHA / Verify prompts immediately, stops execution on the spot, and sounds a high-visibility alert chime so you solve verification yourself.
 
@@ -115,7 +115,7 @@ On-device Dank Memer automation and local 3×3 fishing ML solver for **Windows (
 
 ### Option B: Android APK (`DankAssistant-Android.apk`)
 
-> Requires **Android 8.0+ (API 26+)**. Standalone 670 KB APK — no root and no Accessibility permissions required.
+> Requires **Android 8.0+ (API 26+)**. Standalone 674 KB APK — no root and no Accessibility permissions required.
 
 1. Download [**`DankAssistant-Android.apk`**](https://dankassistant.tech/download/android) and enable **Install unknown apps** when prompted.
 2. Open **Dank Assistant**, sign in to Discord Web, leave **Desktop View OFF** in Options, and tap **Test Beep** to verify alarm volume.
@@ -146,9 +146,9 @@ while (bot.running) {
 
 * **100% On-Device:** Runs strictly on your own PC or Android device with zero external telemetry servers or credential collection.
 * **Account Guidance:** Safe pacing for casual sessions on a main Discord ID, though using an **alt account** is always recommended for heavy or long runs.
-* **Verify v1.2.0 Checksums ([Full Safety Checklist](https://dankassistant.tech/#reference) · [GitHub Releases](https://github.com/R2K-2209/dank-memer-automation/releases)):**
-  * `DankAssistant-Extension-Windows.zip` (`783,997 bytes`) — SHA-256: `24c120309d8da2a54fe527142478f998c7692083ea05afc0d8f8491ec740c65b`
-  * `DankAssistant-Android.apk` (`686,094 bytes`) — SHA-256: `1ec3a5c1df5d6bce1dd603e4fc3e89fa03f414f887c4ee59c538c3eb2cfcd2ed`
+* **Verify v1.2.1 Checksums ([Full Safety Checklist](https://dankassistant.tech/#reference) · [GitHub Releases](https://github.com/R2K-2209/dank-memer-automation/releases)):**
+  * `DankAssistant-Extension-Windows.zip` (`789,182 bytes`) — SHA-256: `673b26f9ab7d9fdc24f3aad4adb7497587ad529994162f37586d69a16c144c1f`
+  * `DankAssistant-Android.apk` (`690,189 bytes`) — SHA-256: `e530aef2252f4d046e972afeb428604ec29dd070edcb6b0f063bb1e35cb4141d`
 
 ---
 
