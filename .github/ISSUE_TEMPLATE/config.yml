@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Setup Guide & FAQ
+    url: https://github.com/R2K-2209/dank-memer-automation#troubleshooting--faq
+    about: Check Windows/Android setup steps, Desktop View guidance, and verification audio notes before opening an issue.
